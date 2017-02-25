@@ -1,0 +1,1 @@
+This is just a brain dump of some things I can do, and might use as a reference for my own personal projects.
